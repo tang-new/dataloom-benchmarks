@@ -1,0 +1,269 @@
+{
+  "model": "DataLoom + GPT 6.1 Sol",
+  "affiliation": "Alibaba Cloud + Zhejiang University",
+  "dataset": "birdsql/bird_mini_dev (2026-10-28 release)",
+  "evaluation_protocol": {
+    "metric": "Strict Execution Accuracy (EX)",
+    "timeout_seconds": 30.0,
+    "equality": "Exact Python row-set equality (zero float/Decimal tolerance)",
+    "independent_per_dialect": true,
+    "stock_database_images": true
+  },
+  "scores": {
+    "sqlite": {
+      "pass": 469,
+      "total": 500,
+      "ex_pct": 93.8,
+      "executable": 500
+    },
+    "mysql": {
+      "pass": 428,
+      "total": 500,
+      "ex_pct": 85.6,
+      "executable": 500
+    },
+    "postgresql": {
+      "pass": 448,
+      "total": 500,
+      "ex_pct": 89.6,
+      "executable": 500
+    },
+    "overall": {
+      "pass": 1345,
+      "total": 1500,
+      "ex_pct": 89.67,
+      "executable": 1500
+    }
+  },
+  "difficulty_breakdown": {
+    "sqlite": {
+      "simple": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "moderate": {
+        "pass": 29,
+        "total": 32,
+        "pct": 90.62
+      },
+      "challenging": {
+        "pass": 432,
+        "total": 460,
+        "pct": 93.91
+      }
+    },
+    "mysql": {
+      "simple": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "moderate": {
+        "pass": 28,
+        "total": 32,
+        "pct": 87.5
+      },
+      "challenging": {
+        "pass": 392,
+        "total": 460,
+        "pct": 85.22
+      }
+    },
+    "postgresql": {
+      "simple": {
+        "pass": 8,
+        "total": 8,
+        "pct": 100.0
+      },
+      "moderate": {
+        "pass": 28,
+        "total": 32,
+        "pct": 87.5
+      },
+      "challenging": {
+        "pass": 412,
+        "total": 460,
+        "pct": 89.57
+      }
+    }
+  },
+  "per_database_breakdown": {
+    "sqlite": {
+      "california_schools": {
+        "pass": 45,
+        "total": 49,
+        "pct": 91.84
+      },
+      "card_games": {
+        "pass": 63,
+        "total": 69,
+        "pct": 91.3
+      },
+      "codebase_community": {
+        "pass": 28,
+        "total": 31,
+        "pct": 90.32
+      },
+      "debit_card_specializing": {
+        "pass": 14,
+        "total": 14,
+        "pct": 100.0
+      },
+      "european_football_2": {
+        "pass": 31,
+        "total": 31,
+        "pct": 100.0
+      },
+      "financial": {
+        "pass": 43,
+        "total": 46,
+        "pct": 93.48
+      },
+      "formula_1": {
+        "pass": 54,
+        "total": 55,
+        "pct": 98.18
+      },
+      "student_club": {
+        "pass": 33,
+        "total": 37,
+        "pct": 89.19
+      },
+      "superhero": {
+        "pass": 48,
+        "total": 50,
+        "pct": 96.0
+      },
+      "thrombosis_prediction": {
+        "pass": 79,
+        "total": 86,
+        "pct": 91.86
+      },
+      "toxicology": {
+        "pass": 31,
+        "total": 32,
+        "pct": 96.88
+      }
+    },
+    "mysql": {
+      "california_schools": {
+        "pass": 42,
+        "total": 49,
+        "pct": 85.71
+      },
+      "card_games": {
+        "pass": 61,
+        "total": 69,
+        "pct": 88.41
+      },
+      "codebase_community": {
+        "pass": 26,
+        "total": 31,
+        "pct": 83.87
+      },
+      "debit_card_specializing": {
+        "pass": 13,
+        "total": 14,
+        "pct": 92.86
+      },
+      "european_football_2": {
+        "pass": 29,
+        "total": 31,
+        "pct": 93.55
+      },
+      "financial": {
+        "pass": 38,
+        "total": 46,
+        "pct": 82.61
+      },
+      "formula_1": {
+        "pass": 50,
+        "total": 55,
+        "pct": 90.91
+      },
+      "student_club": {
+        "pass": 30,
+        "total": 37,
+        "pct": 81.08
+      },
+      "superhero": {
+        "pass": 44,
+        "total": 50,
+        "pct": 88.0
+      },
+      "thrombosis_prediction": {
+        "pass": 71,
+        "total": 86,
+        "pct": 82.56
+      },
+      "toxicology": {
+        "pass": 24,
+        "total": 32,
+        "pct": 75.0
+      }
+    },
+    "postgresql": {
+      "california_schools": {
+        "pass": 43,
+        "total": 49,
+        "pct": 87.76
+      },
+      "card_games": {
+        "pass": 64,
+        "total": 69,
+        "pct": 92.75
+      },
+      "codebase_community": {
+        "pass": 28,
+        "total": 31,
+        "pct": 90.32
+      },
+      "debit_card_specializing": {
+        "pass": 13,
+        "total": 14,
+        "pct": 92.86
+      },
+      "european_football_2": {
+        "pass": 30,
+        "total": 31,
+        "pct": 96.77
+      },
+      "financial": {
+        "pass": 40,
+        "total": 46,
+        "pct": 86.96
+      },
+      "formula_1": {
+        "pass": 53,
+        "total": 55,
+        "pct": 96.36
+      },
+      "student_club": {
+        "pass": 30,
+        "total": 37,
+        "pct": 81.08
+      },
+      "superhero": {
+        "pass": 45,
+        "total": 50,
+        "pct": 90.0
+      },
+      "thrombosis_prediction": {
+        "pass": 72,
+        "total": 86,
+        "pct": 83.72
+      },
+      "toxicology": {
+        "pass": 30,
+        "total": 32,
+        "pct": 93.75
+      }
+    }
+  },
+  "sha256": {
+    "predict_mini_dev_sqlite.json": "5291aba036550e8781e60e84dceb48519c6fe2eb6c48d4ebf6686a8f95c32e78",
+    "predict_mini_dev_mysql.json": "506b04c60b5c1a2aee0d65916f114f6da7c2d72dc37285a716751ffa4b439e90",
+    "predict_mini_dev_postgresql.json": "cf33a0061cbd1694dcd01c8129c85904c2e3bfcab160e65bf45c384ccd31a2b0"
+  }
+}
