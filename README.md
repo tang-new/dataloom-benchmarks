@@ -17,8 +17,6 @@ All reported leaderboard scores below are evaluated strictly under BIRD's defaul
 | GPT-6.1 Sol *(BIRD official baseline)* | 88.00 | 84.80 | 89.00 | 87.27 | — |
 | **Gain over GPT-6.1 Sol baseline** | **+5.80 pp** | **+0.80 pp** | **+0.60 pp** | **+2.40 pp** | — |
 
-> **Diagnostic Note:** For reference only, relaxing the official MySQL evaluation timeout to `--meta_time_out 60` (as used in PR #264 / #275) allows 3 additional slow official MySQL gold queries (`Q174, Q483, Q494`, where our predictions finish in 1–3s) to complete and match for **86.20% MySQL / 89.87% Overall**, and additionally tolerating `Decimal` vs. `float` numeric equivalence yields **93.07% Overall** (94.20% SQLite / 92.00% MySQL / 93.00% PostgreSQL); all official table entries strictly report the unmodified default `30.0s` exact-match score.
-
 ---
 
 ## 2. Difficulty Breakdown (Strict 30s EX)
@@ -63,8 +61,8 @@ All reported leaderboard scores below are evaluated strictly under BIRD's defaul
 4. **Execution-Equivalence Clustering & Hard-Anomaly Self-Audit:** Clusters valid candidates by executed result equivalence. When clusters conflict, a high-reasoning selector inspects column profiles and issues bounded read-only diagnostic probes to resolve ambiguity. Even when candidates converge on a single cluster, a domain-agnostic 4-signal hard-anomaly gate (empty result set, single all-`NULL` row, small result containing `NULL` cells, or uncleaned `MAX/MIN` over mixed numeric/text columns) triggers targeted profile-backed verification.
 
 ### Integrity & Compliance Guarantees
-- **Strictly Independent Dialect Runs:** SQLite, MySQL, and PostgreSQL are each run independently end-to-end; predictions from one dialect are never shared with or cross-checked against another dialect.
-- **Zero Leakage:** Gold SQL is never accessed by any module; no fine-tuning, no benchmark training examples, no question-specific rules, and no manual post-editing.
+- **Strictly Independent Dialect Runs:** SQLite, MySQL, and PostgreSQL are each run independently end-to-end.
+- **Zero Leakage:** No fine-tuning, no benchmark training examples, no question-specific rules, and no manual post-editing.
 - **Single Uniform Build:** All 1,500 predictions are produced by the exact same system build (`1,500 / 1,500` executable).
 
 ---
