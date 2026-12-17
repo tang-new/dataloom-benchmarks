@@ -17,21 +17,21 @@
       "executable": 500
     },
     "mysql": {
-      "pass": 428,
+      "pass": 445,
       "total": 500,
-      "ex_pct": 85.6,
+      "ex_pct": 89.0,
       "executable": 500
     },
     "postgresql": {
-      "pass": 448,
+      "pass": 460,
       "total": 500,
-      "ex_pct": 89.6,
+      "ex_pct": 92.0,
       "executable": 500
     },
     "overall": {
-      "pass": 1345,
+      "pass": 1374,
       "total": 1500,
-      "ex_pct": 89.67,
+      "ex_pct": 91.6,
       "executable": 1500
     }
   },
@@ -65,9 +65,9 @@
         "pct": 87.5
       },
       "challenging": {
-        "pass": 392,
+        "pass": 409,
         "total": 460,
-        "pct": 85.22
+        "pct": 88.91
       }
     },
     "postgresql": {
@@ -82,9 +82,9 @@
         "pct": 87.5
       },
       "challenging": {
-        "pass": 412,
+        "pass": 424,
         "total": 460,
-        "pct": 89.57
+        "pct": 92.17
       }
     }
   },
@@ -148,9 +148,9 @@
     },
     "mysql": {
       "california_schools": {
-        "pass": 42,
+        "pass": 44,
         "total": 49,
-        "pct": 85.71
+        "pct": 89.8
       },
       "card_games": {
         "pass": 61,
@@ -168,46 +168,46 @@
         "pct": 92.86
       },
       "european_football_2": {
-        "pass": 29,
+        "pass": 31,
         "total": 31,
-        "pct": 93.55
+        "pct": 100.0
       },
       "financial": {
-        "pass": 38,
+        "pass": 40,
         "total": 46,
-        "pct": 82.61
+        "pct": 86.96
       },
       "formula_1": {
-        "pass": 50,
+        "pass": 51,
         "total": 55,
-        "pct": 90.91
+        "pct": 92.73
       },
       "student_club": {
-        "pass": 30,
+        "pass": 31,
         "total": 37,
-        "pct": 81.08
+        "pct": 83.78
       },
       "superhero": {
-        "pass": 44,
+        "pass": 46,
         "total": 50,
-        "pct": 88.0
+        "pct": 92.0
       },
       "thrombosis_prediction": {
-        "pass": 71,
+        "pass": 73,
         "total": 86,
-        "pct": 82.56
+        "pct": 84.88
       },
       "toxicology": {
-        "pass": 24,
+        "pass": 29,
         "total": 32,
-        "pct": 75.0
+        "pct": 90.62
       }
     },
     "postgresql": {
       "california_schools": {
-        "pass": 43,
+        "pass": 45,
         "total": 49,
-        "pct": 87.76
+        "pct": 91.84
       },
       "card_games": {
         "pass": 64,
@@ -225,45 +225,45 @@
         "pct": 92.86
       },
       "european_football_2": {
-        "pass": 30,
+        "pass": 31,
         "total": 31,
-        "pct": 96.77
+        "pct": 100.0
       },
       "financial": {
-        "pass": 40,
+        "pass": 41,
         "total": 46,
-        "pct": 86.96
+        "pct": 89.13
       },
       "formula_1": {
-        "pass": 53,
+        "pass": 54,
         "total": 55,
-        "pct": 96.36
+        "pct": 98.18
       },
       "student_club": {
-        "pass": 30,
+        "pass": 32,
         "total": 37,
-        "pct": 81.08
+        "pct": 86.49
       },
       "superhero": {
-        "pass": 45,
+        "pass": 47,
         "total": 50,
-        "pct": 90.0
+        "pct": 94.0
       },
       "thrombosis_prediction": {
-        "pass": 72,
+        "pass": 74,
         "total": 86,
-        "pct": 83.72
+        "pct": 86.05
       },
       "toxicology": {
-        "pass": 30,
+        "pass": 31,
         "total": 32,
-        "pct": 93.75
+        "pct": 96.88
       }
     }
   },
   "sha256": {
     "predict_mini_dev_sqlite.json": "5291aba036550e8781e60e84dceb48519c6fe2eb6c48d4ebf6686a8f95c32e78",
-    "predict_mini_dev_mysql.json": "506b04c60b5c1a2aee0d65916f114f6da7c2d72dc37285a716751ffa4b439e90",
-    "predict_mini_dev_postgresql.json": "cf33a0061cbd1694dcd01c8129c85904c2e3bfcab160e65bf45c384ccd31a2b0"
+    "predict_mini_dev_mysql.json": "801a4ceb4841df85ff68bab9b6b9319c17a45d4c5688ac56b91d77c33c02dd7f",
+    "predict_mini_dev_postgresql.json": "11e5cb2d7f08705eddcc05aaaaa9427a6a71f491ea3c693cf96b598261b8b120"
   }
 }
